@@ -24,5 +24,6 @@ chrome-user-data
 *.swp
 *.swo
 /test-results/
+/tests-examples/
 /playwright-report/
 /playwright/.cache/
