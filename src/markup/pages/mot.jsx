@@ -6,9 +6,8 @@ import Header from "../layout/header";
 import Footer from "../layout/footer";
 
 // Elements
-import AboutUsOneSection from "../elements/about-us-1";
-import ServicesSection from "../elements/services-1";
-import TeamTwoSection from "../elements/team-2";
+import MotSection from "../elements/mot";
+import BookingForm from '../elements/booking-form';
 
 // Images
 import bnrImg from "../../images/banner/bnr3.jpg";
@@ -37,20 +36,17 @@ function Mot() {
 					</div>
 				</div>
 
-				{/*<SliderTwoSection />*/}
+				<MotSection />
 
-				{/*<PartnerShipsSection />*/}
-
-				<AboutUsOneSection />
-
-				{/*<AboutUsFourSection />*/}
-
-				<ServicesSection />
-
-				{/*<FeatureThreeSection />*/}
-
-				<TeamTwoSection />
-
+				<section className="section-area section-sp1">
+					<div className="container">
+						<div className="row">
+							<div className="col-lg-12 col-md-7 mb-30 mb-md-50">
+								<BookingForm />
+							</div>
+						</div>
+					</div>
+				</section>
 
 			</div>
 

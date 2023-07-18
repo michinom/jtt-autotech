@@ -22,7 +22,7 @@ function AboutUsOneSection() {
 								<h2 className="title">WHY CHOOSE US</h2>
 								<p>JTT Autotech specialise in service and repairs on all makes of motor vehicle</p>
 								<ul className="list-check-squer mb-50 mb-sm-30">
-									<li>Established since 2001</li>
+									<li>Established in 2001</li>
 									<li>State of the art workshop</li>
 									<li>Fully qualified technicians</li>
 									<li>Honest and professional service</li>

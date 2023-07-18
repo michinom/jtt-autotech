@@ -9,6 +9,10 @@ import ReCAPTCHA from "react-google-recaptcha";
 function BookingForm() {
 
     const [startDate, setStartDate] = useState(new Date());
+    const isWeekday = (date) => {
+        const day = date.getDay();
+        return day !== 0 && day !== 6;
+      };
 
     const setCaptchaToken = useState(null);
     const captchaRef = useRef(null);
@@ -74,7 +78,7 @@ function BookingForm() {
         <>
             <form className="booking-form ajax-form" ref={form} onSubmit={sendEmail}>
                 <div className="heading-bx mb-20">
-                    <h2 className="title mb-0">BOOK YOUR CAR FOR A SERVICE</h2>
+                    <h2 className="title mb-0">BOOK A SERVICE/MOT WITH US</h2>
                 </div>
                 <div className="row">
                     <div className="col-lg-4">
@@ -149,6 +153,7 @@ function BookingForm() {
                                     minDate={new Date()}
                                     dateFormat="dd MMM yyyy"
                                     className="form-control"
+                                    filterDate={isWeekday}
                                     onChange={(date) => setStartDate(date)} />
                             </div>
                         </div>

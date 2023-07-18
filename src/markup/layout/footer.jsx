@@ -62,8 +62,8 @@ function useFooter() {
 						<div className="row">
 							<div className="col-xl-4 col-md-6">
 								<div className="widget footer_widget">
-									<h5 className="footer-title">Company</h5>
-									<p className="mb-20">Need a special repair service? we are happy to fulfil every request in order to exceed your expectations</p>
+									<h5 className="footer-title">JTT Autotech</h5>
+									<p className="mb-20">Get in touch to book your service or MOT. We specialise in service and repairs on all makes of motor vehicle</p>
 									<div className="ft-content">
 										<i className="fa fa-phone"></i>
 										<span>Talk To Our Team</span>
@@ -73,7 +73,7 @@ function useFooter() {
 							</div>
 							<div className="col-xl-4 col-md-6">
 								<div className="widget widget-link-2">
-									<h5 className="footer-title">Our Solutions</h5>
+									<h5 className="footer-title">Our Services</h5>
 									<ul>
 										<li><Link to="/about-us">About Us</Link></li>
 										<li><Link to="#">Engine Services</Link></li>
@@ -92,21 +92,12 @@ function useFooter() {
 							</div>
 							<div className="col-xl-4 col-md-6">
 								<div className="widget widget_info">
-									<h5 className="footer-title">Subscribe Now</h5>
-									<p className="mb-20">Weekly Breaking News Analysis And Cutting Edge Advices On Job Searching.</p>
-									<form className="subscribe-form subscription-form mb-30">
-										<div className="ajax-message"></div>
-										<div className="input-group">
-											<input name="email" required="required" className="form-control" placeholder="Email Address" type="email" />
-											<div className="input-group-append">
-												<button name="submit" value="Submit" type="submit" className="btn btn-block btn-primary radius-sm">Send</button>
-											</div>
-										</div>
-									</form>
+									<h5 className="footer-title">Social Links</h5>
 									<ul className="list-inline ft-social-bx">
 										<li><a target="_blank" rel="noreferrer" href="https://www.facebook.com/JTTAutotech/" className="btn button-sm"><i className="fa fa-facebook"></i></a></li>
+										<li><a target="_blank" rel="noreferrer" href="https://goo.gl/maps/bZ7jvtiU7YaiwqudA" className="btn button-sm"><i className="fa fa-google"></i></a></li>
 										{/*<li><a target="_blank" rel="noreferrer" href="https://twitter.com/" className="btn button-sm"><i className="fa fa-twitter"></i></a></li>
-											<li><a target="_blank" rel="noreferrer" href="https://www.linkedin.com/" className="btn button-sm"><i className="fa fa-linkedin"></i></a></li>
+											
 											<li><a target="_blank" rel="noreferrer" href="https://www.instagram.com/" className="btn button-sm"><i className="fa fa-instagram"></i></a></li>*/}
 									</ul>
 								</div>

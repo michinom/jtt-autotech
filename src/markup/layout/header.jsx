@@ -80,6 +80,21 @@ function useHeader() {
 									<li>
 										<Link to="/servicing">Servicing</Link>
 									</li>
+									<li>
+										<Link to="#">Services<i className="fa fa-chevron-down"></i></Link>
+										<ul className="sub-menu">
+											<li className="add-menu-left">
+												<ul>
+													<li><Link to="/service-engine-diagnostics"><span>Engine Diagnostics</span> </Link></li>
+													<li><Link to="/service-lube-oil-and-filters"><span>Lube Oil and Filters</span></Link></li>
+													<li><Link to="/service-belts-and-hoses"><span>Belts and Hoses</span></Link></li>
+													<li><Link to="/service-air-conditioning"><span>Air Conditioning</span></Link></li>
+													<li><Link to="/service-brake-repair"><span>Brake Repair</span></Link></li>
+													<li><Link to="/service-tire-and-wheel-services"><span>Tire and Wheel Services</span></Link></li>
+												</ul>
+											</li>
+										</ul>
+									</li>
 									<li className="has-mega-menu "><Link to="#">Pages<i className="fa fa-chevron-down"></i></Link>
 										<ul className="mega-menu">
 											<li>
@@ -117,21 +132,7 @@ function useHeader() {
 											</li>
 										</ul>
 									</li>
-									<li>
-										<Link to="#">Services<i className="fa fa-chevron-down"></i></Link>
-										<ul className="sub-menu">
-											<li className="add-menu-left">
-												<ul>
-													<li><Link to="/service-engine-diagnostics"><span>Engine Diagnostics</span> </Link></li>
-													<li><Link to="/service-lube-oil-and-filters"><span>Lube Oil and Filters</span></Link></li>
-													<li><Link to="/service-belts-and-hoses"><span>Belts and Hoses</span></Link></li>
-													<li><Link to="/service-air-conditioning"><span>Air Conditioning</span></Link></li>
-													<li><Link to="/service-brake-repair"><span>Brake Repair</span></Link></li>
-													<li><Link to="/service-tire-and-wheel-services"><span>Tire and Wheel Services</span></Link></li>
-												</ul>
-											</li>
-										</ul>
-									</li>
+								
 									<li><Link to="/contact-us">Contact</Link>
 									</li>
 								</ul>

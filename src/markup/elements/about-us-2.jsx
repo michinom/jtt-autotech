@@ -86,7 +86,7 @@ class AboutUsTwoSection extends Component {
 								<div className="about-imgbox">
 									<img src={aboutPic2} alt="" />
 									<div className="about-year">
-										<h2 className="count"><Count counter={20} /> +</h2>
+										<h2 className="count"><Count counter={parseInt(new Date().getFullYear())-2001} />+</h2>
 										<h6 className="text">Years in Service</h6>
 										<Link to="/booking" className="btn btn-warning">Book A Service</Link>
 									</div>
