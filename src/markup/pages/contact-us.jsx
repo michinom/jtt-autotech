@@ -60,15 +60,20 @@ function Contact() {
 	const sendEmail = (e) => {
 		e.preventDefault();
 
-		emailjs.sendForm('service_67oig34', 'template_7y8cxxr', form.current, '6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe')
+		emailjs.sendForm('service_67oig34', 'template_7y8cxxr', form.current, 'ZTeLzksJ-kmEf3kit')
 			.then((result) => {
 				console.log(result.text);
 				console.log("Message Sent!");
 				toastifySuccess();
+				document.getElementById('email').value = '';
+				document.getElementById('name').value = '';
+				document.getElementById('phone').value = '';
+				document.getElementById('message').value = '';
 			}, (error) => {
 				console.log(error.text);
 				toastifyFail();
 			})
+
 	}
 
 	return (
@@ -98,6 +103,7 @@ function Contact() {
 											<div className="form-group">
 												<div className="input-group">
 													<input
+														id="name"
 														name="name"
 														type="text"
 														required className="form-control valid-character"
@@ -110,6 +116,7 @@ function Contact() {
 											<div className="form-group">
 												<div className="input-group">
 													<input
+														id="email"
 														name="email"
 														type="email"
 														className="form-control"
@@ -122,6 +129,7 @@ function Contact() {
 											<div className="form-group">
 												<div className="input-group">
 													<input
+														id="phone"
 														name="phone"
 														type="text"
 														required className="form-control int-value"
@@ -134,6 +142,7 @@ function Contact() {
 											<div className="form-group">
 												<div className="input-group">
 													<textarea
+														id="message"
 														name="message"
 														rows="4"
 														className="form-control"

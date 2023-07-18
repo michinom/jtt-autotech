@@ -60,7 +60,7 @@ function BookingForm() {
     const sendEmail = (e) => {
         e.preventDefault();
 
-        emailjs.sendForm('service_67oig34', 'template_7y8cxxr', form.current, '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI')
+        emailjs.sendForm('service_67oig34', 'template_32w38ak', form.current, 'ZTeLzksJ-kmEf3kit')
             .then((result) => {
                 console.log(result.text);
                 console.log("Message Sent!");
@@ -85,7 +85,11 @@ function BookingForm() {
                         <div className="form-group">
                             <h6 className="form-title">CAR REGISTRATION</h6>
                             <div className="input-group">
-                                <input type="text" className="form-control bg-warning text-dark text-center text-uppercase" placeholder="e.g. AB12 ABC" />
+                                <input 
+                                    name="reg"
+                                    type="text" 
+                                    className="form-control bg-warning text-dark text-center text-uppercase" 
+                                    placeholder="e.g. AB12 ABC" />
                             </div>
                         </div>
                     </div>
@@ -93,7 +97,7 @@ function BookingForm() {
                         <div className="form-group">
                             <h6 className="form-title">VEHICLE MAKE</h6>
                             <div className="input-group">
-                                <select className="form-control">
+                                <select className="form-control" name="make">
                                     <option value="" selected="selected">Choose...</option>
                                     <option value="Alfa Romeo">Alfa Romeo</option>
                                     <option value="Audi">Audi</option>
@@ -154,6 +158,7 @@ function BookingForm() {
                                     dateFormat="dd MMM yyyy"
                                     className="form-control"
                                     filterDate={isWeekday}
+                                    name="date"
                                     onChange={(date) => setStartDate(date)} />
                             </div>
                         </div>
@@ -165,38 +170,50 @@ function BookingForm() {
                             <div className="row">
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing4" />
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing4" name="mot" value="Yes"/>
                                         <label className="form-check-label" for="customControlAutosizing4">MOT</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing1" />
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing1" name="standard" value="Yes"/>
                                         <label className="form-check-label" for="customControlAutosizing1">Full Service - Standard</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing2" />
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing2" name="premium" value="Yes"/>
                                         <label className="form-check-label" for="customControlAutosizing2">Full Service - Premium</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing3" />
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing3" name="major" value="Yes" />
                                         <label className="form-check-label" for="customControlAutosizing3">Full Service - Major</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing5" />
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing5" name="ac" value="Yes" />
                                         <label className="form-check-label" for="customControlAutosizing5">Air Conditioning</label>
                                     </div>
                                 </div>
-                                <div className="col-md-12 col-lg-4">
+                                <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing6" />
-                                        <label className="form-check-label" for="customControlAutosizing6">Transmission Repair</label>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing6" name="brakes" value="Yes" />
+                                        <label className="form-check-label" for="customControlAutosizing6">Brakes</label>
+                                    </div>
+                                </div>
+                                <div className="col-md-12 col-lg-3">
+                                    <div className="form-check custom-checkbox mb-10">
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing4" name="tyres" value="Yes" />
+                                        <label className="form-check-label" for="customControlAutosizing6">Tyres</label>
+                                    </div>
+                                </div>
+                                <div className="col-md-12 col-lg-3">
+                                    <div className="form-check custom-checkbox mb-10">
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing6" name="other" value="Yes" />
+                                        <label className="form-check-label" for="customControlAutosizing6">Other (please specify below)</label>
                                     </div>
                                 </div>
                             </div>
@@ -248,7 +265,7 @@ function BookingForm() {
                     <div className="col-lg-6">
                         <div className="form-group">
                             <div className="input-group">
-                                <select className="form-control">
+                                <select className="form-control" name="customer-type">
                                     <option value="New Customer" selected="selected">New Customer</option>
                                     <option value="Existing Customer">Existing Customer</option>
                                 </select>
@@ -271,12 +288,13 @@ function BookingForm() {
                         </div>
                     </div>
                     <div className="col-lg-12 mb-4">
-                        <ReCAPTCHA
-                            sitekey="6LcP6fwSAAAAAHs_NhZ08q3VKVZe1JGkDk8kQLOA"
-                            ref={captchaRef}
-                            onChange={useCallback(() => setDisableSubmit(false), [])}
-                            onVerify={verify}
-                        />
+                    <ReCAPTCHA
+                        render="explicit" 
+                        sitekey="6LcP6fwSAAAAAHs_NhZ08q3VKVZe1JGkDk8kQLOA"
+                        ref={captchaRef}
+                        onChange={useCallback(() => setDisableSubmit(false),[])}
+                        onVerify={verify}
+                    />
                     </div>
                     <div className="col-lg-12">
                         <button name="submit" type="submit" value="Submit" className="btn btn-primary btn-lg" disabled={disableSubmit}> Send Message</button>
@@ -286,6 +304,6 @@ function BookingForm() {
             </form>
         </>
     );
-}
+    }
 
 export default BookingForm;
