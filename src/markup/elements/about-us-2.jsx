@@ -1,6 +1,5 @@
 import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
-import ModalVideo from 'react-modal-video'
 
 // Elements
 import Count from '../elements/counter-sensor';
@@ -70,7 +69,7 @@ class AboutUsTwoSection extends Component {
 										<div className="counter-style-1">
 											<div className="text-secondry">
 												<h2 className="text-primary">
-													<Count counter={5} />
+													<Count counter={2} />
 													<span> MOT</span>
 												</h2>
 											</div>
@@ -95,9 +94,6 @@ class AboutUsTwoSection extends Component {
 						</div>
 					</div>
 				</section>
-
-				<ModalVideo channel='youtube' isOpen={this.state.isOpen} videoId='PkkV1vLHUvQ' onClose={() => this.setState({ isOpen: false })} />
-
 			</>
 		);
 	}

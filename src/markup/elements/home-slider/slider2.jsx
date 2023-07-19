@@ -1,7 +1,6 @@
 import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import Slider from "react-slick";
-import ModalVideo from 'react-modal-video'
 
 // Import Images
 import slide1 from "../../../images/slider/slider1/slide1.jpg"
@@ -96,8 +95,6 @@ class SliderOne extends Component{
 						<li><a target="_blank" rel="noreferrer" href="https://www.linkedin.com/">linkdin</a></li>
 					</ul>
 				</div>
-				
-				<ModalVideo channel='youtube' isOpen={this.state.isOpen} videoId='PkkV1vLHUvQ' onClose={() => this.setState({isOpen: false})} />
 				
 			</>
 		);

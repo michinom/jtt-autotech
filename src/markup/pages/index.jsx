@@ -6,17 +6,14 @@ import Footer from "../layout/footer";
 
 // Elements
 import AboutUsOneSection from "../elements/about-us-1";
-import ServicesSection from "../elements/services-1";
+import ServicesSection from "../elements/services-section";
 
 // Images
 import bnrImg from "../../images/banner/1st-slide.jpg";
 
-
 function Index() {
-
 	return (
 		<>
-
 			<Header />
 
 			<div className="page-content bg-white">

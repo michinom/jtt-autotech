@@ -12,8 +12,10 @@ function BookingForm() {
     const isWeekday = (date) => {
         const day = date.getDay();
         return day !== 0 && day !== 6;
-      };
+    };
 
+	//ReCaptcha
+    const siteKey = process.env.REACT_APP_CAPTCHA_SITE_KEY
     const setCaptchaToken = useState(null);
     const captchaRef = useRef(null);
 
@@ -60,7 +62,7 @@ function BookingForm() {
     const sendEmail = (e) => {
         e.preventDefault();
 
-        emailjs.sendForm('service_67oig34', 'template_32w38ak', form.current, 'ZTeLzksJ-kmEf3kit')
+		emailjs.sendForm(process.env.REACT_APP_EMAILJS_SERVICE_ID, process.env.REACT_APP_BOOKING_FORM_TEMPLATE, form.current, process.env.REACT_APP_EMAILJS_USER_ID)
             .then((result) => {
                 console.log(result.text);
                 console.log("Message Sent!");
@@ -85,10 +87,10 @@ function BookingForm() {
                         <div className="form-group">
                             <h6 className="form-title">CAR REGISTRATION</h6>
                             <div className="input-group">
-                                <input 
+                                <input
                                     name="reg"
-                                    type="text" 
-                                    className="form-control bg-warning text-dark text-center text-uppercase" 
+                                    type="text"
+                                    className="form-control bg-warning text-dark text-center text-uppercase"
                                     placeholder="e.g. AB12 ABC" />
                             </div>
                         </div>
@@ -170,19 +172,19 @@ function BookingForm() {
                             <div className="row">
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing4" name="mot" value="Yes"/>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing4" name="mot" value="Yes" />
                                         <label className="form-check-label" for="customControlAutosizing4">MOT</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing1" name="standard" value="Yes"/>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing1" name="standard" value="Yes" />
                                         <label className="form-check-label" for="customControlAutosizing1">Full Service - Standard</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing2" name="premium" value="Yes"/>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing2" name="premium" value="Yes" />
                                         <label className="form-check-label" for="customControlAutosizing2">Full Service - Premium</label>
                                     </div>
                                 </div>
@@ -288,13 +290,13 @@ function BookingForm() {
                         </div>
                     </div>
                     <div className="col-lg-12 mb-4">
-                    <ReCAPTCHA
-                        render="explicit" 
-                        sitekey="6LcP6fwSAAAAAHs_NhZ08q3VKVZe1JGkDk8kQLOA"
-                        ref={captchaRef}
-                        onChange={useCallback(() => setDisableSubmit(false),[])}
-                        onVerify={verify}
-                    />
+                        <ReCAPTCHA
+                            render="explicit"
+                            sitekey={siteKey}
+                            ref={captchaRef}
+                            onChange={useCallback(() => setDisableSubmit(false), [])}
+                            onVerify={verify}
+                        />
                     </div>
                     <div className="col-lg-12">
                         <button name="submit" type="submit" value="Submit" className="btn btn-primary btn-lg" disabled={disableSubmit}> Send Message</button>
@@ -304,6 +306,6 @@ function BookingForm() {
             </form>
         </>
     );
-    }
+}
 
 export default BookingForm;

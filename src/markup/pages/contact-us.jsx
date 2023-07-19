@@ -14,12 +14,13 @@ import aboutPic2 from "../../images/about/pic2.jpg";
 
 
 function Contact() {
-	
+
 	//ReCaptcha
+    const siteKey = process.env.REACT_APP_CAPTCHA_SITE_KEY
 	const setCaptchaToken = useState(null);
 	const captchaRef = useRef(null);
 
-	const [disableSubmit,setDisableSubmit] = useState(true);
+	const [disableSubmit, setDisableSubmit] = useState(true);
 
 	const verify = () => {
 		captchaRef.current.getResponse().then(res => {
@@ -60,7 +61,7 @@ function Contact() {
 	const sendEmail = (e) => {
 		e.preventDefault();
 
-		emailjs.sendForm('service_67oig34', 'template_7y8cxxr', form.current, 'ZTeLzksJ-kmEf3kit')
+		emailjs.sendForm(process.env.REACT_APP_EMAILJS_SERVICE_ID, process.env.REACT_APP_CONTACT_FORM_TEMPLATE, form.current, process.env.REACT_APP_EMAILJS_USER_ID)
 			.then((result) => {
 				console.log(result.text);
 				console.log("Message Sent!");
@@ -155,9 +156,9 @@ function Contact() {
 										</div>
 										<div className="col-lg-12 mb-4">
 											<ReCAPTCHA
-												sitekey="6LcP6fwSAAAAAHs_NhZ08q3VKVZe1JGkDk8kQLOA"
+												sitekey={siteKey}
 												ref={captchaRef}
-												onChange={useCallback(() => setDisableSubmit(false),[])}
+												onChange={useCallback(() => setDisableSubmit(false), [])}
 												onVerify={verify}
 											/>
 										</div>
