@@ -5,8 +5,6 @@ import bg1 from "../../images/background/bg1.png";
 import motPic from "../../images/jtt-autotech-mot-45.jpg";
 
 function MotSection() {
-
-
 	return (
 		<>
 

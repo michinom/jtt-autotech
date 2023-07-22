@@ -8,7 +8,7 @@ import slide2 from "../../../images/slider/slider1/slide2.jpg"
 import slide3 from "../../../images/slider/slider1/slide3.jpg"
 import slide4 from "../../../images/slider/slider1/slide4.jpg"
 
-class SliderOne extends Component{
+class SliderTwo extends Component{
 	
 	constructor () {
 		super()
@@ -101,4 +101,4 @@ class SliderOne extends Component{
 	}
 }
 
-export default SliderOne;
+export default SliderTwo;
