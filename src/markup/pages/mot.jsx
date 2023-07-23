@@ -15,6 +15,7 @@ import bnrImg from "../../images/banner/bnr3.jpg";
 const pageName = "MOT";
 
 function Mot() {
+
 	return (
 		<>
 

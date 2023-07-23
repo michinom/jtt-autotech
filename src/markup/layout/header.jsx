@@ -88,7 +88,7 @@ function useHeader() {
 													<li><Link to="/service-engine-diagnostics"><span>Engine Diagnostics</span> </Link></li>
 													<li><Link to="/service-lube-oil-and-filters"><span>Lube Oil and Filters</span></Link></li>
 													<li><Link to="/service-belts-and-hoses"><span>Belts and Hoses</span></Link></li>
-													<li><Link to="/service-air-conditioning"><span>Air Conditioning</span></Link></li>
+													<li><Link to="/air-con"><span>Air Conditioning</span></Link></li>
 													<li><Link to="/service-brake-repair"><span>Brake Repair</span></Link></li>
 													<li><Link to="/service-tire-and-wheel-services"><span>Tire and Wheel Services</span></Link></li>
 												</ul>

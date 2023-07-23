@@ -4,6 +4,9 @@ import { Link } from 'react-router-dom';
 function PricingTableSection() {
 
 	const lightRedBg = { backgroundColor: '#fcc7c7' };
+	const standard = process.env.REACT_APP_SERVICE_PRICE_STANDARD;
+	const premium = process.env.REACT_APP_SERVICE_PRICE_PREMIUM;
+	const major = process.env.REACT_APP_SERVICE_PRICE_MAJOR;
 
 	return (
 		<>
@@ -23,7 +26,7 @@ function PricingTableSection() {
 										<div className="pricingtable-main">
 											<div className="pricingtable-price">
 												<span className="priceing-doller">from £</span>
-												<span className="pricingtable-bx">119.95</span>
+												<span className="pricingtable-bx">{standard}</span>
 											</div>
 											<div className="pricingtable-title">
 												<h4>Standard Service</h4>
@@ -96,7 +99,7 @@ function PricingTableSection() {
 										<div className="pricingtable-main">
 											<div className="pricingtable-price">
 												<span className="priceing-doller">from £</span>
-												<span className="pricingtable-bx">155.00</span>
+												<span className="pricingtable-bx">{premium}</span>
 											</div>
 											<div className="pricingtable-title">
 												<h4>PREMIUM SERVICE</h4>
@@ -166,7 +169,7 @@ function PricingTableSection() {
 										<div className="pricingtable-main">
 											<div className="pricingtable-price">
 												<span className="priceing-doller">from £</span>
-												<span className="pricingtable-bx">180.00</span>
+												<span className="pricingtable-bx">{major}</span>
 											</div>
 											<div className="pricingtable-title">
 												<h4>MAJOR SERVICE</h4>
