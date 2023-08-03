@@ -83,7 +83,7 @@ function BookingForm() {
                     <h2 className="title mb-0">BOOK A SERVICE/MOT WITH US</h2>
                 </div>
                 <div className="row">
-                    <div className="col-lg-4">
+                    <div className="col-lg-3">
                         <div className="form-group">
                             <h6 className="form-title">CAR REGISTRATION</h6>
                             <div className="input-group">
@@ -95,7 +95,7 @@ function BookingForm() {
                             </div>
                         </div>
                     </div>
-                    <div className="col-lg-4">
+                    <div className="col-lg-3">
                         <div className="form-group">
                             <h6 className="form-title">VEHICLE MAKE</h6>
                             <div className="input-group">
@@ -150,7 +150,20 @@ function BookingForm() {
                             </div>
                         </div>
                     </div>
-                    <div className="col-lg-4">
+                    <div className="col-lg-3">
+                        <div className="form-group">
+                        <h6 className="form-title">SERVICE TYPE</h6>
+                            <div className="input-group">
+                                <select className="form-control" name="service-type">
+                                    <option value="New Customer" selected="selected">No Service Needed...</option>
+                                    <option value="Standard Service">Standard Service</option>
+                                    <option value="Premium Service">Premium Service</option>
+                                    <option value="Major Service">Major Service</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="col-lg-3">
                         <div className="form-group">
                             <h6 className="form-title">DATE REQUIRED</h6>
                             <div className="input-group">
@@ -165,10 +178,9 @@ function BookingForm() {
                             </div>
                         </div>
                     </div>
-
                     <div className="col-lg-12">
                         <div className="form-group">
-                            <h6 className="form-title">SELECT SERVICES NEEDED</h6>
+                            <h6 className="form-title">SELECT OTHER SERVICES NEEDED</h6>
                             <div className="row">
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
@@ -178,20 +190,20 @@ function BookingForm() {
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing1" name="standard" value="Yes" />
-                                        <label className="form-check-label" for="customControlAutosizing1">Full Service - Standard</label>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing1" name="clutch" value="Yes" />
+                                        <label className="form-check-label" for="customControlAutosizing1">Clutch</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing2" name="premium" value="Yes" />
-                                        <label className="form-check-label" for="customControlAutosizing2">Full Service - Premium</label>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing2" name="engine" value="Yes" />
+                                        <label className="form-check-label" for="customControlAutosizing2">Engine Diagnostics</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">
                                     <div className="form-check custom-checkbox mb-10">
-                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing3" name="major" value="Yes" />
-                                        <label className="form-check-label" for="customControlAutosizing3">Full Service - Major</label>
+                                        <input type="checkbox" className="form-check-input" id="customControlAutosizing3" name="exhaust" value="Yes" />
+                                        <label className="form-check-label" for="customControlAutosizing3">Exhaust</label>
                                     </div>
                                 </div>
                                 <div className="col-md-12 col-lg-3">

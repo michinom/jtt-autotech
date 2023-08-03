@@ -14,6 +14,7 @@ import Booking from './pages/booking';
 import ContactUs from './pages/contact-1';
 import Contact from './pages/contact-us';
 import Tos from './pages/terms-of-use';
+import PrivacyStatement from './pages/privacy-statement';
 import JobCareer from './pages/job-career';
 import Servicing from './pages/servicing';
 import Services from './pages/service-1';
@@ -41,6 +42,7 @@ function Markup() {
 					<Route exact path='/contact-1' element={<ContactUs />} />
 					<Route exact path='/contact-us' element={<Contact />} />
 					<Route exact path='/terms-of-use' element={<Tos />} />
+					<Route exact path='/privacy-statement' element={<PrivacyStatement />} />
 					<Route exact path='/job-career' element={<JobCareer />} />
 					<Route exact path='/servicing' element={<Servicing />} />
 					<Route exact path='/service-1' element={<Services />} />
