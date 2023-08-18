@@ -78,13 +78,11 @@ function useHeader() {
 										<Link to="/mot">MOT</Link>
 									</li>
 									<li>
-										<Link to="/servicing">Servicing</Link>
-									</li>
-									<li>
 										<Link to="#">Services<i className="fa fa-chevron-down"></i></Link>
 										<ul className="sub-menu">
 											<li className="add-menu-left">
 												<ul>
+													<li><Link to="/servicing"><span>Servicing</span></Link></li>
 													<li><Link to="/service-engine-diagnostics"><span>Engine Diagnostics</span> </Link></li>
 													<li><Link to="/service-lube-oil-and-filters"><span>Lube Oil and Filters</span></Link></li>
 													<li><Link to="/service-belts-and-hoses"><span>Belts and Hoses</span></Link></li>

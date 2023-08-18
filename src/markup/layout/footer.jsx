@@ -116,7 +116,7 @@ function useFooter() {
 									<li><Link to="/index">Home</Link></li>
 									<li><Link to="/about-us">About</Link></li>
 									<li><Link to="/terms-of-use">Terms of Use</Link></li>
-									<li><Link to="/services">Services</Link></li>
+									<li><Link to="/privacy-statement">Privacy Statement</Link></li>
 									<li><Link to="/contact-us">Contact</Link></li>
 								</ul>
 							</div>
