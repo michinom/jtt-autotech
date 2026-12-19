@@ -20,7 +20,7 @@ function PricingTableSection() {
 					</div>
 					<div className="pricingtable-row">
 						<div className="row">
-							<div className="col-xl-4 col-sm-6 mb-30">
+							<div className="col-xl-4 col-sm-4 mb-30">
 								<div className="pricingtable-wrapper style1">
 									<div className="pricingtable-inner">
 										<div className="pricingtable-main">
@@ -90,7 +90,7 @@ function PricingTableSection() {
 									</div>
 								</div>
 							</div>
-							<div className="col-xl-4 col-sm-6 mb-30">
+							<div className="col-xl-4 col-sm-4 mb-30">
 								<div className="pricingtable-wrapper style1 pricingtable-highlight">
 									<div className="pricingtable-tag">
 										most used
@@ -163,7 +163,7 @@ function PricingTableSection() {
 									</div>
 								</div>
 							</div>
-							<div className="col-xl-4 col-sm-6 mb-30">
+							<div className="col-xl-4 col-sm-4 mb-30">
 								<div className="pricingtable-wrapper style1">
 									<div className="pricingtable-inner">
 										<div className="pricingtable-main">
